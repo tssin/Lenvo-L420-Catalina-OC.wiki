@@ -1,0 +1,1 @@
+![L420](https://raw.githubusercontent.com/tssin/Lenvo-L420-Catalina-OC/main/L420.gif)
